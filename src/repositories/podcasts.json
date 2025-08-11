@@ -1,0 +1,38 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "MARIO SERGIO CORTELLA - Flow #474",
+    "videoId": "Gd6aSyT2NqE",
+    "categories": [
+      "filosofia"
+    ]
+  },
+  {
+    "podcastName": "inteligencia limitada",
+    "episode": "CIÊNCIA X ANTICIÊNCIA: TRÊS ELEMENTOS, CARLOS, EMILIO E KAMILA - Inteligência Ltda. Podcast #1570",
+    "videoId": "QZDpQo4Q884",
+    "categories": [
+      "ciência",
+      "anticiência"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "MENTIRAM PRA VOCÊ SOBRE INTELIGÊNCIA ARTIFICIAL [com Fabio Akita]",
+    "videoId": "sf4Gxf0LiKo",
+    "categories": [
+      "inteligência artificial",
+      "programação"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "MONJA COEN - Flow #86",
+    "videoId": "DrH0vkZKV84",
+    "categories": [
+      "budismo",
+      "meditação",
+      "religião"
+    ]
+  }
+]
